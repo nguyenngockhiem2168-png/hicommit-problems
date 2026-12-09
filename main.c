@@ -35,13 +35,9 @@ else{
     tiendien += k*2834;
    k = 0;
   }
-    if (k >= 400){
-    tiendien +=400*2927;
-    k-=400;
-   }
-  else{
+    if (k > 0){
     tiendien += k*2927;
-   k = 0;
-  }
+    k=0;
+   }
   return 0;
 }
