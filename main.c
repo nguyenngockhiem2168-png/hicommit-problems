@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main() {
- int k;
+  int k;
   long long tiendien = 0;
   scanf ("%d",&k);
 if (k >= 50){
@@ -11,7 +11,7 @@ else{
    tiendien += k*1678;
    k = 0;
   }
-  if (k >= 50){
+if (k >= 50){
     tiendien += 50*1734;
     k -= 50;
     }
@@ -47,6 +47,6 @@ else{
     tiendien += k*2927;
     k = 0;
    }
-  printf ("%11d", tiendien);
+  printf ("%lld", tiendien);
   return 0;
 }
