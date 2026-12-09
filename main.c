@@ -2,13 +2,13 @@
 int main() {
  int k;
   long long tiendien = 0;
-  scanf("%d",&k);
+  scanf ("%d",&k);
 if (k >= 50){
-    tiendien += 50*1678;
-    k -= 50;
+   tiendien += 50*1678;
+   k -= 50;
     }
 else{
-    tiendien += k*1678;
+   tiendien += k*1678;
    k = 0;
   }
   if (k >= 50){
