@@ -47,5 +47,6 @@ else{
     tiendien += k*2927;
     k=0;
    }
+  printf("%11d",tiendien);
   return 0;
 }
