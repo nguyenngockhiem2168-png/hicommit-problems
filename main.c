@@ -13,6 +13,12 @@ int main() {
     max_days = 31 ;
   } else if (m == 4 || m == 6 || m ==9 || m == 11){
     max_days =30;
+  } else {
+    if ((y % 400 == 0) || (y % 4 == 0 && y % 100 != 0)) {
+      max_days = 29;
+    } else {
+      max_days = 29
+    }
   }
   return 0;
 }
