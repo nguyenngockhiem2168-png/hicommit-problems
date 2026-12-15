@@ -6,7 +6,7 @@ int main() {
   int i = 1;
   scanf("%d", &n);
   while (i <= n) {
-    giaithua = giaithua * i
+    giaithua = giaithua * i;
     i = i + 1;
     }
   printf("%d\n",giaithua);
