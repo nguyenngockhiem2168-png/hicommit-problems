@@ -1,14 +1,13 @@
 #include <stdio.h>
-
 int main() {
   int n;
-   scanf("%d",&n);
+  scanf("%d",&n);
   int s = 0;
   int i = 1;
  while (i <= n){
-      s+= 1;
+      s+= i;
       i++;
   }
-  printf("%d", s);
+  printf("%d\n", s);
   return 0;
 }
