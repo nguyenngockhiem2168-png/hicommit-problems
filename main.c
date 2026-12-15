@@ -2,11 +2,13 @@
 
 int main() {
   int n;
-  int sum = 0;
-  scanf("%d",&n);
-  for (i = 0, i < n, i ++);{
-      sum += 1;
+   scanf("%d",&n);
+  int s = 0;
+  int i = 1;
+ while (i <= n){
+      s+= 1;
+      i++;
   }
-  printf("%d", sum);
+  printf("%d", s);
   return 0;
 }
