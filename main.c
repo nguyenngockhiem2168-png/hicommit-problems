@@ -12,8 +12,11 @@ int main() {
         printf("B\n");
     } else if (diem >= 5.5) {
         printf("C\n");
-    } else if (diem >= 4.0) {
+    } else if (dtb >= 4.0) {
         printf("D\n");
+    } else {
+        printf("F\n");
     }
+}
     return 0;
 }
