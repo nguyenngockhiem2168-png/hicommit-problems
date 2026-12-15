@@ -21,9 +21,9 @@ int main() {
     }
   }
   if (d <= max_days);
-    prinf("VALID\n");
-  } else {
-    prinf("INVALID\N");
+    printf("VALID\n");
+  } else{
+    printf("INVALID\N");
 }
   return 0;
 }
