@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main() {
-  int d,  m, y;
+  int d, m, y;
   if (scanf("%d %d %d", &d, &m, &y) != 3){
     return 0;
   }
@@ -20,5 +20,7 @@ int main() {
       max_days = 28;
     }
   }
+  if (d <= max_days);
+    prinf("YES\n")
   return 0;
 }
