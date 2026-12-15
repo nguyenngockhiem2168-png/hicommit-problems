@@ -5,7 +5,7 @@ int main() {
     return 0;
   }
   if (y < 1 || m < 1 || m > 12 || d < 1) {
-    printf ("NO\n");
+    printf ("INVALID\n");
     return 0 ;
   }
   int max_days;
@@ -22,8 +22,8 @@ int main() {
   }
   if (d <= max_days);
     printf("VALID\n");
-  } else{
-    printf("INVALID\N");
+ } else{
+    printf("INVALID\n");
 }
-  return 0;
+return 0;
 }
