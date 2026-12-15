@@ -19,6 +19,7 @@ int main() {
         printf("D\n");
    } else {
          printf("F\n");
-      }   
+      }  
+    }
     return 0;
 }
