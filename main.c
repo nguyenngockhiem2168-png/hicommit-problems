@@ -1,11 +1,16 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
+  int d,  m, y;
+  if (scanf("%d %d %d", &d, &m, &y) != 3){
     return 0;
+  }
+  if (y < 1 || m < 1 || m > 12 || d < 1) {
+    printf ("NO\n");
+    return 0 ;
+  }
+  int max_days;
+  if (m == 1 || m == 3 || 5 || m == 7 || m == 8 || m == 10 || m == 12) {
+    max_days = 31 ;
+  }
+  return 0;
 }
