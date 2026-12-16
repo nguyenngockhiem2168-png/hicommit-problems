@@ -7,6 +7,6 @@ int main() {
     tong += n%10;
     n/=10;
   }
-  printf("ld",tong);
+  printf("%lld",tong);
   return 0;
 }
