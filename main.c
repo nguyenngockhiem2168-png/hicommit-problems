@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main() {
   long long n;
-  scanf("lld",&n);
+  scanf("%lld",&n);
   long long tong = 0;
   while(n>0){
     tong += n%10;
