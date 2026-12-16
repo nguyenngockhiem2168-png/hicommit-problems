@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main() {
   long long n;
-  scanf("%lld",&n)
+  scanf("%lld",&n);
   int den = 0
   if (n==0){
   } else{
