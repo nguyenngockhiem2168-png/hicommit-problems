@@ -11,13 +11,13 @@ int main() {
         if (x > 0) {
             duong++;
         } else if (x < 0) {
-            am++
+            am++;
         } else {
-            khong++
+            khong++;
         }
     }
 
-    printf("%d %d %d", duong, am, khong)
+    printf("%d %d %d", duong, am, khong);
 
     return 0;
 }
