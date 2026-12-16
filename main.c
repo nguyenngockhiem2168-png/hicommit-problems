@@ -2,15 +2,15 @@
 int main() {
   long long n;
   scanf("%lld",&n);
-  int den = 0
+  int dem = 0;
   if (n==0){
     dem = 1;
   } else{
     while (n>0){
-      dem++
-      n/=10
+      dem++;
+      n/=10;
     }
   }
-  printf("%d",dem)
+  printf("%d",dem);
   return 0;
 }
