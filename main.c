@@ -4,12 +4,13 @@ int main() {
   scanf("%lld",&n);
   int den = 0
   if (n==0){
+    dem = 1;
   } else{
     while (n>0){
       dem++
       n/=10
     }
   }
-  printf("%d")
+  printf("%d",dem)
   return 0;
 }
